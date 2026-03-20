@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Datatype:wght@100..900&family=Explora&family=Knewave&display=swap");
+
+/*
+font-family: "Dancing Script", cursive;
+font-family: "Datatype", monospace;
+font-family: "Knewave", system-ui;
+font-family: "Explora", serif;
+*/
+
+@import url("https://fonts.googleapis.com/css2?family=Grey+Qo&family=Oi&family=Playwrite+FR+Trad:wght@100..400&display=swap");
+
+/*
+font-family: "Oi", serif;
+font-family: "Grey Qo", cursive;
+font-family: "Playwrite FR Trad", cursive;
+*/
+
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/*centralizar o site*/
+.container {
+  width: 80%;
+  margin: auto;
+}
+.navbar-topo {
+  background-color: #5f9ea0;
+  color: #ffffff;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+  justify-content: space-between;
+}
+
+.menu-topo {
+  list-style: none;
+  display: flex;
+  /*tanto o gap quanto o margin colocam um espaço entre os itens, porém o gap só coloca um espaço entre os itens, enquanto o margin em todos os lados além de entre eles*/
+  gap: 20px;
+}
+
+.menu-topo a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu-topo a:hover {
+  color: #000000;
+}
+
+.conteudo {
+  display: flex; /*ativa o flexbox*/
+}
+
+.menu-lateral {
+  /*além do px e do width o flex também define o tamanho do item*/
+  flex: 1;
+  background-color: #deb887;
+  color: #ff0000;
+}
+
+.menu-lateral ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-lateral li {
+  border-bottom: 1px solid #000000;
+}
+
+.menu-lateral a {
+  display: block;
+  padding: 10px;
+  color: #000000;
+  text-decoration: none;
+  text-align: center;
+}
+
+.menu-lateral a:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+main {
+  flex: 4;
+  background-color: #6495ed;
+  display: flex;
+}
+
+footer {
+  background-color: #dc143c;
+  color: blanchedalmond;
+  text-align: center;
+}
+
+header,
+main,
+footer {
+  padding: 20px;
+}
+
+main section {
+  padding: 10px;
+  flex: 3;
+  text-align: justify;
+  font-family: "Datatype", monospace;
+}
+
+main aside {
+  background-color: #80808000;
+  padding: 10px;
+  flex: 1;
+  margin-left: 20px;
+  font-family: "Explora", serif;
+  font-size: 30px;
+}
+
+header .logo {
+  padding: 10px;
+  width: 30%;
+  margin-right: 10px;
+}
+header .titulo {
+  background-color: #ffe4c4;
+  padding: 20px;
+  width: 70%;
+}
+header .logo img {
+  width: 50px;
+}
