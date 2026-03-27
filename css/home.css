@@ -134,3 +134,39 @@ header .titulo {
 header .logo img {
   width: 50px;
 }
+
+table {
+  border-collapse: collapse; /*junta as linhas da tabela, sem ele fica um pequeno espaço entre as linhas da tabela*/
+  width: 100%;
+  text-align: center;
+}
+
+td, th {
+  border: 1px solid black;
+}
+
+thead {
+  background-color: black;
+  color: white;
+}
+
+thead th {
+  padding: 10px;
+}
+
+td {
+  padding: 5px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: gray;
+}
+
+tbody tr:hover {
+  background-color: aquamarine;
+}
+
+tfoot {
+  background-color: black;
+  color: white;
+}
